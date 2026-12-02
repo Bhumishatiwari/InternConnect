@@ -1,0 +1,11 @@
+# Database credentials
+config/database.php
+
+# Uploaded files and personal documents
+config/uploads/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
